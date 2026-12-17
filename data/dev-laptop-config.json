@@ -1,0 +1,7 @@
+{"mcpServers": {
+  "github": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-github"], "env": {"GITHUB_PERSONAL_ACCESS_TOKEN": "ghp_aB3dE6gH9jK2mN5pQ8sT1vW4yZ7cF0hJ3kL6"}},
+  "files": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem@0.6.2", "/Users/dana"]},
+  "postgres": {"command": "uvx", "args": ["mcp-server-postgres@0.3.1"], "env": {"DB_PASSWORD": "${PG_PASSWORD}"}},
+  "crm-tool": {"url": "http://mcp.some-vendor.io/sse"},
+  "slack": {"command": "npx", "args": ["-y", "slack-mcp@latest"], "env": {"SLACK_BOT_TOKEN": "my-bot-token-value"}}
+}}
